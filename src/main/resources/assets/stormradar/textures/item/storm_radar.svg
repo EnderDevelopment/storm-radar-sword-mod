@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <!-- Storm Radar sword blade -->
+  <rect x="6" y="1" width="4" height="8" fill="#c0d6e4"/>
+  <rect x="7" y="1" width="2" height="8" fill="#e6f2fa"/>
+  <!-- Crossguard -->
+  <rect x="4" y="9" width="8" height="2" fill="#8b6d3f"/>
+  <!-- Handle -->
+  <rect x="7" y="11" width="2" height="4" fill="#5b4423"/>
+  <!-- Compass rose on the crossguard, echoing the radar theme -->
+  <circle cx="8" cy="10" r="0.75" fill="#e6f2fa"/>
+</svg>

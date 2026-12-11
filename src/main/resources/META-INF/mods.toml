@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[61,)"
+license="MIT"
+
+[[mods]]
+modId="stormradar"
+version="1.0.0"
+displayName="Storm Radar"
+description='''Adds the Storm Radar sword: while held in the main hand it pings the action bar every 10 ticks with the exact distance to the nearest witherstormmod:wither_storm.'''
+
+[[dependencies.stormradar]]
+modId="forge"
+mandatory=true
+versionRange="[61,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.stormradar]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.11,)"
+ordering="NONE"
+side="BOTH"
